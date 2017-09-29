@@ -1,0 +1,1 @@
+![](ListadeCompras/Portrait.png)
